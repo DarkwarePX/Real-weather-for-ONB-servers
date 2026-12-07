@@ -1,0 +1,4 @@
+imagePath="rain.png"
+
+animation state="ECLIPSE"
+frame duration="999.999" x="1" y="1" w="240" h="160" originx="0" originy="0" flipx="0" flipy="0"
